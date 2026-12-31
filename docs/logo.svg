@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="UART">
+<rect width="900" height="260" rx="28" fill="#0d1117"/>
+<!-- 8N1 frame of 0x55, LSB first: start, 1 0 1 0 1 0 1 0, stop -->
+<path d="M90 50H150V110H210V50H270V110H330V50H390V110H450V50H510V110H570V50H630V110H690V50H810" fill="none" stroke="#2dd4bf" stroke-width="7" stroke-linejoin="round"/>
+<text x="450" y="188" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="68" font-weight="700" letter-spacing="10" fill="#f0f6fc">UART</text>
+<text x="450" y="228" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="21" fill="#8b949e">8N1 · SystemVerilog · UVM</text>
+</svg>
