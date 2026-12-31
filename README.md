@@ -41,7 +41,31 @@ The Questa starter edition I use doesn't support `randomize()` or `covergroup`, 
 
 ## Result
 
-**1000/1000 transactions passed — 0 failures, 100% coverage (error bin excluded, unreachable in loopback)**
+| Mode | Pass | Fail | Coverage |
+|---|---|---|---|
+| Loopback | 108 | 0 | 87.50% (7/8 bins) |
+| Bit-bang | 107 | 1 | 100.00% (8/8 bins) |
+
+Loopback cannot send a bad stop bit, so the error bin is only reachable in bit-bang mode. The one bit-bang failure is a known open issue.
+
+<details>
+<summary>Loopback log</summary>
+
+```
+UVM_INFO ... [COV] ---- Coverage Report ----
+UVM_INFO ... [COV] Data Cover:     Covered
+UVM_INFO ... [COV] Corner Values: 6/6
+UVM_INFO ... [COV] Error: Not Found
+UVM_INFO ... [COV] Total Coverage: 87.50%
+UVM_INFO ... [SB] PASS=108  FAIL=0
+
+UVM_ERROR : 0    UVM_FATAL : 0
+```
+
+</details>
+
+<details>
+<summary>Bit-bang log</summary>
 
 ```
 UVM_INFO ... [COV] ---- Coverage Report ----
@@ -49,12 +73,12 @@ UVM_INFO ... [COV] Data Cover:     Covered
 UVM_INFO ... [COV] Corner Values: 6/6
 UVM_INFO ... [COV] Error: Found
 UVM_INFO ... [COV] Total Coverage: 100.00%
-UVM_INFO ... [SB] PASS=1000  FAIL=0
+UVM_INFO ... [SB] PASS=107  FAIL=1
 
-UVM_ERROR : 0    UVM_FATAL : 0
+UVM_ERROR : 1    UVM_FATAL : 0
 ```
 
-All SVAs pass with 0 assertion failures over the same run.
+</details>
 
 ![Waveform](docs/uart_waveform.gif)
 
