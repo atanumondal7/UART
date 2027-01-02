@@ -44,9 +44,9 @@ The Questa starter edition I use doesn't support `randomize()` or `covergroup`, 
 | Mode | Pass | Fail | Coverage |
 |---|---|---|---|
 | Loopback | 108 | 0 | 87.50% (7/8 bins) |
-| Bit-bang | 107 | 1 | 100.00% (8/8 bins) |
+| Bit-bang | 108 | 0 | 100.00% (8/8 bins) |
 
-Loopback cannot send a bad stop bit, so the error bin is only reachable in bit-bang mode. The one bit-bang failure is a known open issue.
+Loopback cannot send a bad stop bit, so the error bin is only reachable in bit-bang mode.
 
 <details>
 <summary>Loopback log</summary>
