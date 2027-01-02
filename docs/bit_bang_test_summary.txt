@@ -111,7 +111,7 @@
 # UVM_INFO ../testbench/uart_coverage.sv(54) @ 10312135000: uvm_test_top.env.coverage [COV] ---- Coverage Report ----
 # UVM_INFO ../testbench/uart_coverage.sv(55) @ 10312135000: uvm_test_top.env.coverage [COV] Data Cover: Covered
 # UVM_INFO ../testbench/uart_coverage.sv(56) @ 10312135000: uvm_test_top.env.coverage [COV] Corner Values: 6/6
-# UVM_INFO ../testbench/uart_coverage.sv(57) @ 10312135000: uvm_test_top.env.coverage [COV] Error:     Found
+# UVM_INFO ../testbench/uart_coverage.sv(57) @ 10312135000: uvm_test_top.env.coverage [COV] Error: Found
 # UVM_INFO ../testbench/uart_coverage.sv(58) @ 10312135000: uvm_test_top.env.coverage [COV] Total Coverage: 100.00%
 # UVM_INFO ../testbench/uart_scoreboard.sv(55) @ 10312135000: uvm_test_top.env.scoreboard [SB] PASS=108  FAIL=0
 #

@@ -53,7 +53,7 @@ Loopback cannot send a bad stop bit, so the error bin is only reachable in bit-b
 
 ```
 UVM_INFO ... [COV] ---- Coverage Report ----
-UVM_INFO ... [COV] Data Cover:     Covered
+UVM_INFO ... [COV] Data Cover: Covered
 UVM_INFO ... [COV] Corner Values: 6/6
 UVM_INFO ... [COV] Error: Not Found
 UVM_INFO ... [COV] Total Coverage: 87.50%
@@ -69,13 +69,13 @@ UVM_ERROR : 0    UVM_FATAL : 0
 
 ```
 UVM_INFO ... [COV] ---- Coverage Report ----
-UVM_INFO ... [COV] Data Cover:     Covered
+UVM_INFO ... [COV] Data Cover: Covered
 UVM_INFO ... [COV] Corner Values: 6/6
 UVM_INFO ... [COV] Error: Found
 UVM_INFO ... [COV] Total Coverage: 100.00%
-UVM_INFO ... [SB] PASS=107  FAIL=1
+UVM_INFO ... [SB] PASS=108  FAIL=0
 
-UVM_ERROR : 1    UVM_FATAL : 0
+UVM_ERROR : 0    UVM_FATAL : 0
 ```
 
 </details>
