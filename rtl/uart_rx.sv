@@ -121,6 +121,19 @@ end
 
 end
 
+logic rx_prev;
+
+always_ff @(posedge clk or negedge rst_n) begin
+
+if(!rst_n) begin
+rx_prev <= 1'b1;
+end
+else begin
+rx_prev <= rx_sync_1;
+end
+
+end
+
 always_comb begin
 
 next_state = current_state;
@@ -128,7 +141,7 @@ next_state = current_state;
 case (current_state)
 
 IDLE: begin
-if(!rx_sync_1) begin
+if(rx_prev && !rx_sync_1) begin
 next_state = START;
 end
 end
