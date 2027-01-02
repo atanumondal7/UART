@@ -1,0 +1,137 @@
+# UVM_INFO @ 0: reporter [RNTST] Running test uart_test...
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 82235000: uvm_test_top.env.scoreboard [SB] MATCH 0x00
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 177705000: uvm_test_top.env.scoreboard [SB] MATCH 0xff
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 273185000: uvm_test_top.env.scoreboard [SB] MATCH 0x55
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 368665000: uvm_test_top.env.scoreboard [SB] MATCH 0xaa
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 464145000: uvm_test_top.env.scoreboard [SB] MATCH 0x01
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 559625000: uvm_test_top.env.scoreboard [SB] MATCH 0x80
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 655105000: uvm_test_top.env.scoreboard [SB] MATCH 0x80
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 750585000: uvm_test_top.env.scoreboard [SB] MATCH 0x80
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 846065000: uvm_test_top.env.scoreboard [SB] MATCH 0xe6
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 941545000: uvm_test_top.env.scoreboard [SB] MATCH 0x00
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1037025000: uvm_test_top.env.scoreboard [SB] MATCH 0x9c
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1132505000: uvm_test_top.env.scoreboard [SB] MATCH 0x2a
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1227985000: uvm_test_top.env.scoreboard [SB] MATCH 0x46
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1323465000: uvm_test_top.env.scoreboard [SB] MATCH 0xd9
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1418945000: uvm_test_top.env.scoreboard [SB] MATCH 0xd8
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1514425000: uvm_test_top.env.scoreboard [SB] MATCH 0xe3
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1609905000: uvm_test_top.env.scoreboard [SB] MATCH 0x7f
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1705385000: uvm_test_top.env.scoreboard [SB] MATCH 0xbe
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1800865000: uvm_test_top.env.scoreboard [SB] MATCH 0xb5
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1896345000: uvm_test_top.env.scoreboard [SB] MATCH 0x40
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 1991825000: uvm_test_top.env.scoreboard [SB] MATCH 0xe5
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2087305000: uvm_test_top.env.scoreboard [SB] MATCH 0x11
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2182785000: uvm_test_top.env.scoreboard [SB] MATCH 0x02
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2278265000: uvm_test_top.env.scoreboard [SB] MATCH 0x32
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2373745000: uvm_test_top.env.scoreboard [SB] MATCH 0x1a
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2469225000: uvm_test_top.env.scoreboard [SB] MATCH 0x58
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2564705000: uvm_test_top.env.scoreboard [SB] MATCH 0x9e
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2660185000: uvm_test_top.env.scoreboard [SB] MATCH 0x48
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2755665000: uvm_test_top.env.scoreboard [SB] MATCH 0x25
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2851145000: uvm_test_top.env.scoreboard [SB] MATCH 0x73
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 2946625000: uvm_test_top.env.scoreboard [SB] MATCH 0xf0
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3042105000: uvm_test_top.env.scoreboard [SB] MATCH 0xeb
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3137585000: uvm_test_top.env.scoreboard [SB] MATCH 0x22
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3233065000: uvm_test_top.env.scoreboard [SB] MATCH 0x1b
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3328545000: uvm_test_top.env.scoreboard [SB] MATCH 0xa4
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3424025000: uvm_test_top.env.scoreboard [SB] MATCH 0x41
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3519505000: uvm_test_top.env.scoreboard [SB] MATCH 0x5b
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3614985000: uvm_test_top.env.scoreboard [SB] MATCH 0x4d
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3710465000: uvm_test_top.env.scoreboard [SB] MATCH 0x17
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3805945000: uvm_test_top.env.scoreboard [SB] MATCH 0x90
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3901425000: uvm_test_top.env.scoreboard [SB] MATCH 0xb0
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 3996905000: uvm_test_top.env.scoreboard [SB] MATCH 0x82
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4092385000: uvm_test_top.env.scoreboard [SB] MATCH 0x31
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4187865000: uvm_test_top.env.scoreboard [SB] MATCH 0x00
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4283345000: uvm_test_top.env.scoreboard [SB] MATCH 0x80
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4378825000: uvm_test_top.env.scoreboard [SB] MATCH 0xbf
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4474305000: uvm_test_top.env.scoreboard [SB] MATCH 0x86
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4569785000: uvm_test_top.env.scoreboard [SB] MATCH 0x4f
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4665265000: uvm_test_top.env.scoreboard [SB] MATCH 0x09
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4760745000: uvm_test_top.env.scoreboard [SB] MATCH 0x98
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4856225000: uvm_test_top.env.scoreboard [SB] MATCH 0xfb
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 4951705000: uvm_test_top.env.scoreboard [SB] MATCH 0xe8
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5047185000: uvm_test_top.env.scoreboard [SB] MATCH 0x94
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5142665000: uvm_test_top.env.scoreboard [SB] MATCH 0xf4
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5238145000: uvm_test_top.env.scoreboard [SB] MATCH 0x75
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5333625000: uvm_test_top.env.scoreboard [SB] MATCH 0xef
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5429105000: uvm_test_top.env.scoreboard [SB] MATCH 0xff
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5524585000: uvm_test_top.env.scoreboard [SB] MATCH 0x94
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5620065000: uvm_test_top.env.scoreboard [SB] MATCH 0x37
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5715545000: uvm_test_top.env.scoreboard [SB] MATCH 0x6d
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5811025000: uvm_test_top.env.scoreboard [SB] MATCH 0x59
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 5906505000: uvm_test_top.env.scoreboard [SB] MATCH 0xa1
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6001985000: uvm_test_top.env.scoreboard [SB] MATCH 0x65
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6097465000: uvm_test_top.env.scoreboard [SB] MATCH 0x02
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6192945000: uvm_test_top.env.scoreboard [SB] MATCH 0x39
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6288425000: uvm_test_top.env.scoreboard [SB] MATCH 0x4e
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6383905000: uvm_test_top.env.scoreboard [SB] MATCH 0x94
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6479385000: uvm_test_top.env.scoreboard [SB] MATCH 0x94
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6574865000: uvm_test_top.env.scoreboard [SB] MATCH 0x3e
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6670345000: uvm_test_top.env.scoreboard [SB] MATCH 0x81
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6765825000: uvm_test_top.env.scoreboard [SB] MATCH 0x03
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6861305000: uvm_test_top.env.scoreboard [SB] MATCH 0xcb
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 6956785000: uvm_test_top.env.scoreboard [SB] MATCH 0x76
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7052265000: uvm_test_top.env.scoreboard [SB] MATCH 0x8b
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7147745000: uvm_test_top.env.scoreboard [SB] MATCH 0x8a
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7243225000: uvm_test_top.env.scoreboard [SB] MATCH 0x71
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7338705000: uvm_test_top.env.scoreboard [SB] MATCH 0x86
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7434185000: uvm_test_top.env.scoreboard [SB] MATCH 0x44
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7529665000: uvm_test_top.env.scoreboard [SB] MATCH 0xf4
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7625145000: uvm_test_top.env.scoreboard [SB] MATCH 0x0c
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7720625000: uvm_test_top.env.scoreboard [SB] MATCH 0xa3
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7816105000: uvm_test_top.env.scoreboard [SB] MATCH 0xba
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 7911585000: uvm_test_top.env.scoreboard [SB] MATCH 0x20
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8007065000: uvm_test_top.env.scoreboard [SB] MATCH 0xaa
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8102545000: uvm_test_top.env.scoreboard [SB] MATCH 0xe3
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8198025000: uvm_test_top.env.scoreboard [SB] MATCH 0x16
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8293505000: uvm_test_top.env.scoreboard [SB] MATCH 0x0b
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8388985000: uvm_test_top.env.scoreboard [SB] MATCH 0xaf
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8484465000: uvm_test_top.env.scoreboard [SB] MATCH 0xcc
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8579945000: uvm_test_top.env.scoreboard [SB] MATCH 0x47
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8675425000: uvm_test_top.env.scoreboard [SB] MATCH 0x2d
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8770905000: uvm_test_top.env.scoreboard [SB] MATCH 0xc3
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8866385000: uvm_test_top.env.scoreboard [SB] MATCH 0x3e
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 8961865000: uvm_test_top.env.scoreboard [SB] MATCH 0xf0
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9057345000: uvm_test_top.env.scoreboard [SB] MATCH 0x4f
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9152825000: uvm_test_top.env.scoreboard [SB] MATCH 0x9b
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9248305000: uvm_test_top.env.scoreboard [SB] MATCH 0x14
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9343785000: uvm_test_top.env.scoreboard [SB] MATCH 0xe6
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9439265000: uvm_test_top.env.scoreboard [SB] MATCH 0xd7
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9534745000: uvm_test_top.env.scoreboard [SB] MATCH 0x9f
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9630225000: uvm_test_top.env.scoreboard [SB] MATCH 0x3d
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9725705000: uvm_test_top.env.scoreboard [SB] MATCH 0x35
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9821185000: uvm_test_top.env.scoreboard [SB] MATCH 0x7c
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 9916665000: uvm_test_top.env.scoreboard [SB] MATCH 0x35
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 10012145000: uvm_test_top.env.scoreboard [SB] MATCH 0x86
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 10107625000: uvm_test_top.env.scoreboard [SB] MATCH 0xda
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 10203105000: uvm_test_top.env.scoreboard [SB] MATCH 0x68
+# UVM_INFO ../testbench/uart_scoreboard.sv(40) @ 10298585000: uvm_test_top.env.scoreboard [SB] MATCH 0x5e
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 10312135000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../testbench/uart_coverage.sv(54) @ 10312135000: uvm_test_top.env.coverage [COV] ---- Coverage Report ----
+# UVM_INFO ../testbench/uart_coverage.sv(55) @ 10312135000: uvm_test_top.env.coverage [COV] Data Cover: Covered
+# UVM_INFO ../testbench/uart_coverage.sv(56) @ 10312135000: uvm_test_top.env.coverage [COV] Corner Values: 6/6
+# UVM_INFO ../testbench/uart_coverage.sv(57) @ 10312135000: uvm_test_top.env.coverage [COV] Error: Found
+# UVM_INFO ../testbench/uart_coverage.sv(58) @ 10312135000: uvm_test_top.env.coverage [COV] Total Coverage: 100.00%
+# UVM_INFO ../testbench/uart_scoreboard.sv(55) @ 10312135000: uvm_test_top.env.scoreboard [SB] PASS=108  FAIL=0
+#
+# --- UVM Report Summary ---
+#
+# ** Report counts by severity
+# UVM_INFO :  118
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [COV]     5
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]   109
+# [TEST_DONE]     1
+# ** Note: $finish    : C:/altera/25.1std/questa_fse/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 10312135 ns  Iteration: 54  Instance: /uart_tb_top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/altera/25.1std/questa_fse/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at C:/altera/25.1std/questa_fse/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+#  quit -f
+# End time: 12:39:12 on Jan 02,2027, Elapsed time: 0:03:34
